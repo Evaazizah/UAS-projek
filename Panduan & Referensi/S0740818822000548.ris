@@ -1,0 +1,23 @@
+TY  - JOUR
+T1  - Analysis of book circulation data and a book recommendation system in academic libraries using data mining techniques
+AU  - Khademizadeh, Shahnaz
+AU  - Nematollahi, Zahra
+AU  - Danesh, Farshid
+JO  - Library & Information Science Research
+VL  - 44
+IS  - 4
+SP  - 101191
+PY  - 2022
+DA  - 2022/10/01/
+SN  - 0740-8188
+DO  - https://doi.org/10.1016/j.lisr.2022.101191
+UR  - https://www.sciencedirect.com/science/article/pii/S0740818822000548
+KW  - Information resource circulation
+KW  - Recommendation system
+KW  - User access pattern
+KW  - Academic library
+KW  - Association rule
+KW  - Collaborative filtering algorithm
+KW  - Data mining
+AB  - The use of data mining modern technology in library management systems and information centers is of great importance. With the increasing availability of a large quantity of information, traditional tools and practices without wasting time and cost cannot respond to users accurately and quickly. The present study aims to analyze book circulation transactions and discover the user's book loan patterns to develop a recommender system. The data included 109,639 transactions and information from 8636 user records. Microsoft SQL Server and Matlab software were applied to analyze the data. Item-based collaborative filtering algorithms and decision tree methods were also applied. The results led to the extraction of rules for suggesting books to users. Analysis of the circulation data could be applied to address many issues like evaluation, collection acquisition policies, allocating funding for materials, and suggesting approaches to deselecting and allocating physical space for materials.
+ER  - 
